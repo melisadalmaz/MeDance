@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MeDance | Randevu Al</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+
+        <div class="logo">Me<span>Dance</span></div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="dances.html">Dansları Keşfet</a></li>
+            <li><a href="movements.html">Hareketleri Öğren</a></li>
+            <li><a href="calendar.html">Çalışma Takvimi</a></li>
+            <li><a href="booking.html">Randevu Al</a></li>
+            <li><a href="dashboard.html">Gelişimim</a></li>
+            <li><a href="contact.html">İletişim</a></li>
+        </ul>
+
+    </nav>
+
+
+    <!-- SAYFA BAŞLIĞI -->
+    <header class="page-header">
+
+        <h1>MeDance Akademi</h1>
+
+        <p>
+            Hayalindeki dansı keşfet, profesyonel eğitmenlerimizle
+            dans yolculuğuna başla.
+        </p>
+
+    </header>
+
+
+    <!-- AKADEMİ TANITIMI -->
+    <main class="container">
+
+        <h2 class="section-title">Eğitmenlerimiz</h2>
+
+        <p class="section-description">
+            Alanında uzman eğitmenlerimizle farklı dans türlerini
+            keşfedebilir ve kendine uygun eğitim programını oluşturabilirsin.
+        </p>
+
+        <div id="instructorList" class="card-container"></div>
+
+
+        <!-- RANDEVU FORMU -->
+        <div class="form-container">
+
+            <h2 class="section-title">Ders Randevusu Oluştur</h2>
+
+            <form id="bookingForm">
+
+                <div class="form-group">
+                    <label for="studentName">Ad Soyad</label>
+
+                    <input
+                        type="text"
+                        id="studentName"
+                        placeholder="Adınızı ve soyadınızı girin"
+                        required
+                    >
+                </div>
+
+
+                <div class="form-group">
+                    <label for="studentEmail">E-posta</label>
+
+                    <input
+                        type="email"
+                        id="studentEmail"
+                        placeholder="ornek@mail.com"
+                        required
+                    >
+                </div>
+
+
+                <div class="form-group">
+                    <label for="instructorSelect">Eğitmen Seç</label>
+
+                    <select id="instructorSelect" required>
+                        <option value="">Eğitmen seçiniz</option>
+                    </select>
+                </div>
+
+
+                <div class="form-group">
+                    <label for="danceSelect">Dans Türü</label>
+
+                    <input
+                        type="text"
+                        id="danceSelect"
+                        readonly
+                        placeholder="Eğitmen seçildiğinde otomatik belirlenir"
+                    >
+                </div>
+
+
+                <div class="form-group">
+                    <label for="bookingDate">Randevu Tarihi</label>
+
+                    <select id="bookingDate" required disabled>
+                        <option value="">Önce eğitmen seçiniz</option>
+                    </select>
+                </div>
+
+
+                <div class="form-group">
+                    <label for="bookingTime">Randevu Saati</label>
+
+                    <select id="bookingTime" required disabled>
+                        <option value="">Önce tarih seçiniz</option>
+                    </select>
+                </div>
+
+
+                <button type="submit" class="btn">
+                    Randevu Oluştur
+                </button>
+
+            </form>
+
+            <div id="bookingMessage"></div>
+
+        </div>
+
+
+        <!-- ALINAN RANDEVULAR -->
+        <h2 class="section-title">Randevularım</h2>
+
+        <div id="myBookings" class="card-container"></div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <p>© 2026 MeDance Akademi | DanceTrack</p>
+
+    </footer>
+
+
+    <script src="js/booking.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MeDance | Çalışma Takvimi</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">Me<span>Dance</span></div>
+
+    <ul class="nav-links">
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="dances.html">Dansları Keşfet</a></li>
+        <li><a href="movements.html">Hareketleri Öğren</a></li>
+        <li><a href="calendar.html">Çalışma Takvimi</a></li>
+        <li><a href="dashboard.html">Gelişimim</a></li>
+        <li><a href="contact.html">İletişim</a></li>
+        <li><a href="booking.html">Randevu Al</a></li>
+    </ul>
+</nav>
+
+<header class="page-header">
+    <h1>Çalışma Takvimim</h1>
+    <p>Kendine hedefler belirle ve dans çalışmalarını planla.</p>
+</header>
+
+<main class="container">
+
+    <div class="form-container">
+
+        <h2 class="section-title">Yeni Çalışma Oluştur</h2>
+
+        <form id="calendarForm">
+
+            <div class="form-group">
+                <label for="practiceDate">Çalışma Tarihi</label>
+                <input type="date" id="practiceDate" required>
+            </div>
+
+            <div class="form-group">
+                <label for="practiceDance">Dans Türü</label>
+
+                <select id="practiceDance" required>
+                    <option value="">Dans seçiniz</option>
+                    <option value="Hip Hop">Hip Hop</option>
+                    <option value="Modern Dans">Modern Dans</option>
+                    <option value="Salsa">Salsa</option>
+                    <option value="Bale">Bale</option>
+                    <option value="Jazz Funk">Jazz Funk</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="practiceMovement">Çalışılacak Hareket</label>
+                <select id="practiceMovement" required>
+                    <option value="">Önce dans seçiniz</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="practiceDuration">Çalışma Süresi (Dakika)</label>
+                <input
+                    type="number"
+                    id="practiceDuration"
+                    min="1"
+                    max="300"
+                    required
+                    placeholder="Örn: 30"
+                >
+            </div>
+
+            <button type="submit" class="btn">
+                Çalışma Ekle
+            </button>
+
+        </form>
+
+    </div>
+
+    <h2 class="section-title">Çalışma Programım</h2>
+
+    <div id="calendarList" class="card-container"></div>
+
+    <div class="price-box">
+        Toplam çalışma süresi:
+        <strong id="totalMinutes">0</strong> dakika
+    </div>
+
+</main>
+
+<footer class="footer">
+    <p>© 2026 MeDance</p>
+</footer>
+
+<script src="js/calendar.js"></script>
+
+</body>
+</html>

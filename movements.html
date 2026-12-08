@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MeDance | Hareketleri Öğren</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">Me<span>Dance</span></div>
+
+    <ul class="nav-links">
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="dances.html">Dansları Keşfet</a></li>
+        <li><a href="movements.html">Hareketleri Öğren</a></li>
+        <li><a href="calendar.html">Çalışma Takvimi</a></li>
+        <li><a href="dashboard.html">Gelişimim</a></li>
+        <li><a href="contact.html">İletişim</a></li>
+        <li><a href="booking.html">Randevu Al</a></li>
+    </ul>
+</nav>
+
+<header class="page-header">
+    <h1>Dans Hareketleri</h1>
+    <p>Temel hareketleri keşfet ve öğrendiklerini takip et.</p>
+</header>
+
+<main class="container">
+
+    <h2 class="section-title">Hareket Kütüphanesi</h2>
+
+    <div class="form-group">
+        <label for="movementDanceFilter">Dans Türü Seç</label>
+
+        <select id="movementDanceFilter">
+            <option value="Tümü">Tüm Danslar</option>
+            <option value="Hip Hop">Hip Hop</option>
+            <option value="Modern Dans">Modern Dans</option>
+            <option value="Salsa">Salsa</option>
+            <option value="Bale">Bale</option>
+            <option value="Jazz Funk">Jazz Funk</option>
+        </select>
+    </div>
+
+    <input
+        type="text"
+        id="movementSearch"
+        class="search-box"
+        placeholder="Hareket ara..."
+    >
+
+    <div id="movementList" class="card-container"></div>
+
+</main>
+
+<footer class="footer">
+    <p>© 2026 MeDance</p>
+</footer>
+
+<script src="js/movements.js"></script>
+
+</body>
+</html>
